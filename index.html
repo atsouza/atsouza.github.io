@@ -4,8 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Adenir Souza | Full Stack Developer</title>
-    <meta name="description" content="Portfolio of Adenir Teixeira de Souza, Full Stack Developer.">
+    <title>Adenir Souza | Senior .NET Engineer</title>
+    <meta name="description" content="Portfolio of Adenir Teixeira de Souza, Senior .NET Engineer.">
     <link rel="stylesheet" href="styles.css">
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -14,9 +14,47 @@
 <body>
     <div class="bg-animated"></div>
     <nav class="navbar">
-        <div class="language-selector">
-            <button class="lang-btn" data-lang="pt" title="Português">🇧🇷</button>
-            <button class="lang-btn active" data-lang="en" title="English">🇺🇸</button>
+        <div class="language-selector" role="group" aria-label="Language selector">
+            <button class="lang-btn" data-lang="pt" title="Português (Brasil)" aria-label="Português (Brasil)">
+                <svg class="flag-icon" viewBox="0 0 60 42" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect width="60" height="42" fill="#009C3B" />
+                    <polygon points="30,5 54,21 30,37 6,21" fill="#FFDF00" />
+                    <circle cx="30" cy="21" r="9.5" fill="#002776" />
+                    <path d="M21.2,18.2 C26.5,16.4 33.8,17.2 39.2,21.5" fill="none" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" />
+                </svg>
+            </button>
+            <button class="lang-btn active" data-lang="en" title="English (US)" aria-label="English (US)">
+                <svg class="flag-icon" viewBox="0 0 60 42" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect width="60" height="42" fill="#B22234" />
+                    <rect y="3.23" width="60" height="3.23" fill="#FFFFFF" />
+                    <rect y="9.69" width="60" height="3.23" fill="#FFFFFF" />
+                    <rect y="16.15" width="60" height="3.23" fill="#FFFFFF" />
+                    <rect y="22.62" width="60" height="3.23" fill="#FFFFFF" />
+                    <rect y="29.08" width="60" height="3.23" fill="#FFFFFF" />
+                    <rect y="35.54" width="60" height="3.23" fill="#FFFFFF" />
+                    <rect width="26" height="22.62" fill="#3C3B6E" />
+                    <g fill="#FFFFFF">
+                        <circle cx="4.5" cy="4" r="1.15" />
+                        <circle cx="9.8" cy="4" r="1.15" />
+                        <circle cx="15.1" cy="4" r="1.15" />
+                        <circle cx="20.4" cy="4" r="1.15" />
+                        <circle cx="7.15" cy="7.7" r="1.15" />
+                        <circle cx="12.45" cy="7.7" r="1.15" />
+                        <circle cx="17.75" cy="7.7" r="1.15" />
+                        <circle cx="4.5" cy="11.4" r="1.15" />
+                        <circle cx="9.8" cy="11.4" r="1.15" />
+                        <circle cx="15.1" cy="11.4" r="1.15" />
+                        <circle cx="20.4" cy="11.4" r="1.15" />
+                        <circle cx="7.15" cy="15.1" r="1.15" />
+                        <circle cx="12.45" cy="15.1" r="1.15" />
+                        <circle cx="17.75" cy="15.1" r="1.15" />
+                        <circle cx="4.5" cy="18.8" r="1.15" />
+                        <circle cx="9.8" cy="18.8" r="1.15" />
+                        <circle cx="15.1" cy="18.8" r="1.15" />
+                        <circle cx="20.4" cy="18.8" r="1.15" />
+                    </g>
+                </svg>
+            </button>
         </div>
 
         <ul class="nav-links">
@@ -37,9 +75,8 @@
             <div class="hero-content">
                 <p class="greeting" data-i18n="hero.greeting">Hello, I am</p>
                 <h1 class="name">Adenir Souza</h1>
-                <h2 class="role" data-i18n="hero.role">Full Stack Developer</h2>
-                <p class="bio-short" data-i18n="hero.bio">Transforming ideas into innovative digital experiences with
-                    clean code and modern design.</p>
+                <h2 class="role" data-i18n="hero.role">Senior .NET Engineer</h2>
+                <p class="bio-short" data-i18n="hero.bio">Senior .NET Engineer with 9 years of experience building scalable systems with C#, ASP.NET Core, AWS, SQL Server, and React.</p>
                 <div class="cta-buttons">
                     <a href="#experience" class="btn primary" data-i18n="hero.cta-experience">View Experience</a>
                     <a href="#contact" class="btn secondary" data-i18n="hero.cta-contact">Contact</a>
@@ -52,71 +89,79 @@
         </section>
 
         <section id="about" class="about section">
-            <h2 class="section-title" data-i18n="about.title">Sobre Mim</h2>
+            <h2 class="section-title" data-i18n="about.title">About Me</h2>
             <div class="about-content">
                 <div class="about-text">
-                    <p data-i18n="about.p1">I am a Full Stack Developer specializing in .NET Core and ReactJS, with solid experience in microservices architectures and AWS. I transform complex problems into scalable solutions that generate real business impact.</p>
-                    <p data-i18n="about.achievements_title">💡 Key achievements:</p>
+                    <p data-i18n="about.p1">Senior .NET Engineer with 9 years of experience building systems with C#, ASP.NET Core, AWS (Amazon Web Services), and SQL Server, mostly in banking, credit cards, foreign exchange, loyalty, and logistics.</p>
+                    <p data-i18n="about.achievements_title">Key highlights:</p>
                     <ul class="about-list">
-                        <li data-i18n="about.achievements_item1">• Optimized logistics routes, achieving a 40% efficiency gain.</li>
-                        <li data-i18n="about.achievements_item2">• Reduced execution time of complex SQL queries by up to 70%.</li>
-                        <li data-i18n="about.achievements_item3">• Modernized legacy systems to microservices-based architectures.</li>
-                        <li data-i18n="about.achievements_item4">• Developed serverless services (AWS Lambda) and REST APIs for new financial products.</li>
+                        <li data-i18n="about.achievements_item1">Built serverless services on AWS Lambda and REST APIs for new credit card products, and integrated anti-fraud systems into critical cash-in operations.</li>
+                        <li data-i18n="about.achievements_item2">Migrated legacy VB.NET monolithic applications to microservices on AWS Lambda for foreign exchange operations, and worked on a cloud migration from Azure to AWS keeping products stable.</li>
+                        <li data-i18n="about.achievements_item3">Optimized complex SQL Server queries and stored procedures, cutting execution time by about 70%.</li>
+                        <li data-i18n="about.achievements_item4">Delivered around 40% operational efficiency gain in logistics delivery routes through custom route optimization algorithms.</li>
                     </ul>
-                    <p data-i18n="about.stack">🛠️ Main Stack: C#, .NET Core, ReactJS, NextJS, JavaScript/TypeScript, NodeJS, AWS Lambda, SQL Server, PostgreSQL, Docker, and RESTful APIs.</p>
-                    <p data-i18n="about.p2">I have worked as a technical consultant on highly complex projects for corporate clients in the banking, real estate, and logistics sectors. I value clear communication with stakeholders and collaborative work in international agile teams.</p>
-                    <p data-i18n="about.p3">Let's talk about how I can contribute to your upcoming projects? Get in touch!</p>
+                    <p data-i18n="about.p2">I work full stack with .NET Core and React, have collaborated with teams in North America and India, and use AI-assisted development daily (GitHub Copilot, Cursor, Claude, ChatGPT).</p>
+                    <p data-i18n="about.p3">Let's talk about how I can contribute to your upcoming projects. Get in touch!</p>
 
-                    <div class="education-box">
-                        <h3><i class="fas fa-graduation-cap"></i> <span data-i18n="about.education">Formação</span></h3>
-                        <p><strong data-i18n="about.degree">Bacharel em Ciência da Computação</strong><br><span
-                                data-i18n="about.university">Universidade Federal de Alfenas</span></p>
+                    <div class="about-meta-grid">
+                        <div class="education-box">
+                            <h3><i class="fas fa-graduation-cap"></i> <span data-i18n="about.education">Education</span></h3>
+                            <p><strong data-i18n="about.degree">Bachelor's in Computer Science</strong><br><span
+                                    data-i18n="about.university">Federal University of Alfenas (Unifal-MG) · 2011 – 2018</span></p>
+                        </div>
+                        <div class="education-box">
+                            <h3><i class="fas fa-language"></i> <span data-i18n="about.languages_title">Languages</span></h3>
+                            <p>
+                                <span data-i18n="about.lang_pt">Portuguese: Native</span><br>
+                                <span data-i18n="about.lang_en">English: Upper-Intermediate</span>
+                            </p>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
         <section id="projects" class="projects section">
-            <h2 class="section-title" data-i18n="projects.title">Projetos em Destaque</h2>
+            <h2 class="section-title" data-i18n="projects.title">Featured Projects</h2>
             <div class="projects-grid">
                 <div class="project-card">
                     <div class="project-content">
-                        <h3 data-i18n="projects.p1.title">Projeto 1</h3>
-                        <p data-i18n="projects.p1.desc">Descrição detalhada do seu projeto aqui. Fale sobre o problema resolvido e o impacto alcançado.</p>
-                        <div class="tags">                         
-                            <span>Lodge</span>
-                            <span>Manager</span>
+                        <h3 data-i18n="projects.p1.title">Gerenciador Maçônico</h3>
+                        <p data-i18n="projects.p1.desc">The complete and modern solution for managing your Lodge. Simplify the administration of the Treasury and Chancellery, track brothers' attendance, manage payments, and keep all Masonic history secure and accessible in one place.</p>
+                        <div class="tags">
+                            <span data-i18n="projects.p1.tag1">Lodge</span>
+                            <span data-i18n="projects.p1.tag2">Management</span>
                         </div>
-                        <div class="project-links">                            
-                            <a href="https://gerenciadormaconico.web.app/" target="_blank"><i class="fas fa-external-link-alt"></i> <span data-i18n="projects.link.access">Access</span></a>
+                        <div class="project-links">
+                            <a href="https://gerenciadormaconico.web.app/" target="_blank" rel="noopener noreferrer"><i class="fas fa-external-link-alt"></i> <span data-i18n="projects.link.access">Access</span></a>
                         </div>
                     </div>
                 </div>
                 <div class="project-card">
                     <div class="project-content">
-                        <h3 data-i18n="projects.p2.title">Projeto 2</h3>
-                        <p data-i18n="projects.p2.desc">Descrição detalhada do seu projeto aqui. Fale sobre o problema resolvido e o impacto alcançado.</p>
+                        <h3 data-i18n="projects.p2.title">THF-3D</h3>
+                        <p data-i18n="projects.p2.desc">A complete product for 3D printing management, built to streamline the workflow of makers and 3D printing businesses. Includes features for generating accurate quotes, as well as tracking sales and managing customer orders.</p>
                         <div class="tags">
-                            <span>Personal</span>
-                            <span>Business</span>
-                            <span>Finances</span>
+                            <span data-i18n="projects.p2.tag1">3D Printing</span>
+                            <span data-i18n="projects.p2.tag2">Quotes</span>
+                            <span data-i18n="projects.p2.tag3">Sales &amp; Orders</span>
                         </div>
-                        <div class="project-links">                            
-                            <a href="https://thf-3d.web.app/" target="_blank"><i class="fas fa-external-link-alt"></i> <span data-i18n="projects.link.access">Access</span></a>
+                        <div class="project-links">
+                            <a href="https://thf-3d.web.app/" target="_blank" rel="noopener noreferrer"><i class="fas fa-external-link-alt"></i> <span data-i18n="projects.link.access">Access</span></a>
                         </div>
                     </div>
                 </div>
                 <div class="project-card">
                     <div class="project-content">
-                        <h3 data-i18n="projects.p3.title">Projeto 3</h3>
-                        <p data-i18n="projects.p3.desc">Descrição detalhada do seu projeto aqui. Fale sobre o problema resolvido e o impacto alcançado.</p>
+                        <h3 data-i18n="projects.p3.title">Band Way</h3>
+                        <p data-i18n="projects.p3.desc">Manage your band with harmony. Organize rehearsals, centralize repertoires, track finances, and plan your shows in a single place, without distractions.</p>
                         <div class="tags">
-                            <span>Musicians</span>
-                            <span>Concerts</span>
-                            <span>Agenda</span>
+                            <span data-i18n="projects.p3.tag1">Musicians</span>
+                            <span data-i18n="projects.p3.tag2">Shows</span>
+                            <span data-i18n="projects.p3.tag3">Schedule</span>
                         </div>
-                        <div class="project-links">                            
-                            <a href="https://bandway-3d8ff.web.app/" target="_blank"><i class="fas fa-external-link-alt"></i> <span data-i18n="projects.link.access">Access</span></a>
+                        <div class="project-links">
+                            <a href="https://bandway-3d8ff.web.app/" target="_blank" rel="noopener noreferrer"><i class="fas fa-external-link-alt"></i> <span data-i18n="projects.link.access">Access</span></a>
                         </div>
                     </div>
                 </div>
@@ -124,62 +169,72 @@
         </section>
 
         <section id="skills" class="skills section">
-            <h2 class="section-title" data-i18n="skills.title">Habilidades Técnicas</h2>
+            <h2 class="section-title" data-i18n="skills.title">Technical Skills</h2>
 
             <div class="skills-category-grid">
                 <div class="skill-category-card">
-                    <h3><i class="fas fa-code"></i> <span data-i18n="skills.languages">Programming Languages</span></h3>
+                    <h3><i class="fas fa-code"></i> <span data-i18n="skills.backend">Backend &amp; .NET</span></h3>
                     <div class="tags">
                         <span>C#</span>
-                        <span>JavaScript</span>
-                        <span>TypeScript</span>
-                        <span>SQL</span>
-                        <span>Java</span>
+                        <span>.NET</span>
+                        <span>.NET Core</span>
+                        <span>ASP.NET Core</span>
+                        <span>ASP.NET Web API</span>
+                        <span>Entity Framework Core</span>
+                        <span>.NET Framework</span>
+                        <span>Razor</span>
+                        <span>Node.js</span>
                     </div>
                 </div>
                 <div class="skill-category-card">
-                    <h3><i class="fas fa-layer-group"></i> <span data-i18n="skills.frameworks">Frameworks &
-                            Libraries</span>
-                    </h3>
+                    <h3><i class="fas fa-layer-group"></i> <span data-i18n="skills.frontend">Frontend &amp; Mobile</span></h3>
                     <div class="tags">
-                        <span>.NET Core</span>
-                        <span>ASP.NET</span>
-                        <span>Spring Boot</span>
-                        <span>ReactJS</span>
-                        <span>NextJS</span>
-                        <span>NodeJS</span>
+                        <span>React</span>
+                        <span>TypeScript</span>
+                        <span>JavaScript</span>
+                        <span>HTML5</span>
+                        <span>CSS3</span>
                         <span>React Native</span>
                         <span>AngularJS</span>
-                        <span>Bootstrap</span>
                         <span>jQuery</span>
                     </div>
                 </div>
                 <div class="skill-category-card">
-                    <h3><i class="fas fa-cloud"></i> <span data-i18n="skills.devops">Cloud & DevOps</span></h3>
+                    <h3><i class="fas fa-cloud"></i> <span data-i18n="skills.devops">Cloud &amp; DevOps</span></h3>
                     <div class="tags">
+                        <span>AWS</span>
                         <span>AWS Lambda</span>
+                        <span>Azure</span>
                         <span>Azure DevOps</span>
-                        <span>GIT</span>
-                        <span>TFS</span>
+                        <span>CI/CD</span>
+                        <span>Docker</span>
+                        <span>Git</span>
                     </div>
                 </div>
                 <div class="skill-category-card">
                     <h3><i class="fas fa-database"></i> <span data-i18n="skills.database">Databases</span></h3>
                     <div class="tags">
                         <span>SQL Server</span>
+                        <span>Stored Procedures</span>
+                        <span data-i18n="skills.query_opt">Query Optimization</span>
                         <span>PostgreSQL</span>
-                        <span>MySQL</span>
                     </div>
                 </div>
                 <div class="skill-category-card">
-                    <h3><i class="fas fa-project-diagram"></i> <span data-i18n="skills.architecture">Architecture &
-                            Additional Technologies</span></h3>
+                    <h3><i class="fas fa-project-diagram"></i> <span data-i18n="skills.architecture">Architecture &amp; APIs</span></h3>
                     <div class="tags">
                         <span data-i18n="skills.microservices">Microservices</span>
-                        <span>APIs RESTful</span>
-                        <span>WebMapping</span>
-                        <span>HTML5</span>
-                        <span>CSS3</span>
+                        <span data-i18n="skills.rest_apis">REST APIs</span>
+                        <span>Serverless</span>
+                    </div>
+                </div>
+                <div class="skill-category-card">
+                    <h3><i class="fas fa-robot"></i> <span data-i18n="skills.ai">AI-Assisted Development</span></h3>
+                    <div class="tags">
+                        <span>GitHub Copilot</span>
+                        <span>Cursor</span>
+                        <span>Claude</span>
+                        <span>ChatGPT</span>
                     </div>
                 </div>
             </div>
@@ -194,68 +249,62 @@
                     <div class="timeline-content">
                         <div class="timeline-header">
                             <div>
+                                <h3>Frenet</h3>
+                                <span class="timeline-role" data-i18n="exp.fullstack_engineer">Full Stack Engineer</span>
+                            </div>
+                            <span class="timeline-date" data-i18n="exp.frenet.period">Jun 2026 – Present</span>
+                        </div>
+                        <div class="timeline-body">
+                            <ul>
+                                <li data-i18n="exp.frenet.item1">Work across all layers of a platform that connects online stores to several carriers and quotes shipping automatically.</li>
+                                <li data-i18n="exp.frenet.item2">Build features in C# and .NET that let store owners offer their customers the best delivery option.</li>
+                                <li data-i18n="exp.frenet.item3">Take part in technical discovery with the team before development.</li>
+                            </ul>
+                            <h4 data-i18n="exp.achievements">Achievements</h4>
+                            <ul>
+                                <li data-i18n="exp.frenet.ach1">Work end to end on a logistics product for e-commerce, from technical discovery to delivery.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
                                 <h3>Deal</h3>
                                 <span class="timeline-role" data-i18n="exp.fullstack">Full Stack Developer</span>
                             </div>
-                            <span class="timeline-date" data-i18n="exp.deal.period">September 2021 – May 2026</span>
+                            <span class="timeline-date" data-i18n="exp.deal.period">Sep 2021 – May 2026</span>
                         </div>
                         <div class="timeline-body">
-                            <h4 data-i18n="exp.deal.bmp.title">BMP (Jun/2025 - Abr/2026):</h4>
+                            <p class="timeline-summary" data-i18n="exp.deal.intro">Worked as a software consultant, allocated to one client at a time on financial, loyalty, and legal systems.</p>
+                            <h4>BMP</h4>
                             <ul>
-                                <li data-i18n="exp.deal.bmp.item1">Desenvolvimento de serviços serverless (AWS Lambda) e
-                                    APIs REST para estruturação da
-                                    arquitetura de novos serviços de Cartão de Crédito.</li>
-                                <li data-i18n="exp.deal.bmp.item2">Implementação e integração de sistemas antifraude
-                                    voltados para operações críticas
-                                    de Cashin.</li>
+                                <li data-i18n="exp.deal.bmp.item1">Built serverless services on AWS Lambda and REST APIs in .NET for new credit card products, took part in the architecture definition, and integrated anti-fraud systems into critical cash-in operations.</li>
                             </ul>
-                            <h4 data-i18n="exp.deal.vertem1.title">Vertem (Jan/2025 - Mai/2025):</h4>
+                            <h4>Banco Ouribank</h4>
                             <ul>
-                                <li data-i18n="exp.deal.vertem1.item1">Atuação crítica na migração de infraestrutura de
-                                    ambientes Microsoft Azure para AWS,
-                                    garantindo a estabilidade dos produtos de fidelidade e gestão de cashback.</li>
-                                <li data-i18n="exp.deal.vertem1.item2">Sustentação de sistemas e desenvolvimento de
-                                    novas funcionalidades utilizando a
-                                    stack .NET Core e ReactJS.</li>
+                                <li data-i18n="exp.deal.ouribank.item1">Migrated legacy VB.NET monolithic applications to microservices on AWS Lambda for foreign exchange (eFX) operations, building and maintaining workers and APIs.</li>
                             </ul>
-                            <h4 data-i18n="exp.deal.ouribank.title">Banco Ouribank (Mai/2024 - Dez/2024):</h4>
+                            <h4>BS2</h4>
                             <ul>
-                                <li data-i18n="exp.deal.ouribank.item1">Modernização de sistemas atuando na migração de
-                                    aplicações monolíticas legadas
-                                    (VB.Net) para arquitetura escalável de microsserviços baseada em AWS Lambda para
-                                    operações de eFX.</li>
-                                <li data-i18n="exp.deal.ouribank.item2">Criação e manutenção contínua de Workers e APIs
-                                    em nuvem.</li>
+                                <li data-i18n="exp.deal.bs2.item1">Developed on the core banking system (payments, bank slips, remittances, and compliance) with .NET Framework, .NET Core, SQL Server, and Razor, optimized queries and stored procedures, and took part in implementing CI/CD in Azure DevOps.</li>
                             </ul>
-                            <h4 data-i18n="exp.deal.rioapps.title">RioAPPS (Mar/2024 - Abr/2024):</h4>
+                            <h4>Vertem</h4>
                             <ul>
-                                <li data-i18n="exp.deal.rioapps.item1">Desenvolvimento de integrações via API para
-                                    sincronização de agendas do Microsoft
-                                    Outlook em plataformas de gestão jurídica (escritórios e cortes).</li>
-                                <li data-i18n="exp.deal.rioapps.item2">Colaboração diária em ambiente global, conduzindo
-                                    alinhamentos técnicos com equipes
-                                    da América do Norte e Índia.</li>
+                                <li data-i18n="exp.deal.vertem.item1">Worked on the migration from Azure to AWS while keeping loyalty and cashback products stable, and maintained, refactored, and built new features with .NET Core, React, and SQL Server across three allocations.</li>
                             </ul>
-                            <h4 data-i18n="exp.deal.vertem2.title">Vertem (Set/2023 - Fev/2024):</h4>
+                            <h4>RioAPPS</h4>
                             <ul>
-                                <li data-i18n="exp.deal.vertem2.item1">Manutenção, refatoração de bases de código
-                                    interno e criação de features para
-                                    plataformas de fidelidade utilizando .NET Core, ReactJS e SQL Server.</li>
+                                <li data-i18n="exp.deal.rioapps.item1">Built API integrations to sync Microsoft Outlook calendars with legal management platforms, with daily technical alignment with teams in North America and India.</li>
                             </ul>
-                            <h4 data-i18n="exp.deal.bs2.title">BS2 (Jul/2022 - Ago/2023):</h4>
+                            <h4 data-i18n="exp.achievements">Achievements</h4>
                             <ul>
-                                <li data-i18n="exp.deal.bs2.item1">Atuação no core bancário, abrangendo produtos de
-                                    meios de pagamento, emissão de
-                                    boletos, remessas e fluxos de compliance.</li>
-                                <li data-i18n="exp.deal.bs2.item2">Desenvolvimento Full Stack (.NET Framework/Core, SQL
-                                    Server, Razor) com esteiras de
-                                    CI/CD via Azure DevOps.</li>
-                            </ul>
-                            <h4 data-i18n="exp.deal.vertem3.title">Vertem (Set/2021 - Jul/2022):</h4>
-                            <ul>
-                                <li data-i18n="exp.deal.vertem3.item1">Manutenção, refatoração de bases de código
-                                    interno e criação de features para
-                                    plataformas de fidelidade utilizando .NET Core, ReactJS e SQL Server.</li>
+                                <li data-i18n="exp.deal.ach1">Delivered new credit card products on a serverless foundation on AWS.</li>
+                                <li data-i18n="exp.deal.ach2">Kept loyalty and cashback products stable during the Azure to AWS migration.</li>
+                                <li data-i18n="exp.deal.ach3">Contributed to more efficient, higher-quality delivery on the core banking system with automated CI/CD.</li>
                             </ul>
                         </div>
                     </div>
@@ -267,22 +316,20 @@
                         <div class="timeline-header">
                             <div>
                                 <h3>Brasil Risk</h3>
-                                <span class="timeline-role" data-i18n="exp.fullstack">Desenvolvedor Full Stack</span>
+                                <span class="timeline-role" data-i18n="exp.fullstack">Full Stack Developer</span>
                             </div>
-                            <span class="timeline-date" data-i18n="exp.brasil-risk.period">Abril 2019 – Agosto
-                                2021</span>
+                            <span class="timeline-date" data-i18n="exp.brasil-risk.period">Apr 2019 – Aug 2021</span>
                         </div>
                         <div class="timeline-body">
                             <ul>
-                                <li data-i18n="exp.brasil-risk.item1">Desenvolvimento ponta a ponta de soluções para
-                                    monitoramento logístico avançado,
-                                    utilizando C# ASP.NET (Backend) e JavaScript, jQuery, HTML5/CSS3 (Frontend).</li>
-                                <li data-i18n="exp.brasil-risk.item2">Otimização expressiva de performance: Redução de
-                                    aproximadamente 70% no tempo de
-                                    execução de consultas complexas em banco de dados SQL.</li>
-                                <li data-i18n="exp.brasil-risk.item3">Modernização de sistemas corporativos mediante
-                                    refatoração de código legado e
-                                    aplicação de melhorias focadas em UX.</li>
+                                <li data-i18n="exp.brasil-risk.item1">Built end-to-end logistics monitoring solutions with C# and ASP.NET on the backend and JavaScript, jQuery, HTML5, and CSS3 on the frontend.</li>
+                                <li data-i18n="exp.brasil-risk.item2">Optimized complex SQL Server queries and database structures.</li>
+                                <li data-i18n="exp.brasil-risk.item3">Improved scalability and performance through backend refactoring and database tuning.</li>
+                                <li data-i18n="exp.brasil-risk.item4">Modernized corporate systems by refactoring legacy code and improving UX.</li>
+                            </ul>
+                            <h4 data-i18n="exp.achievements">Achievements</h4>
+                            <ul>
+                                <li data-i18n="exp.brasil-risk.ach1">Cut the execution time of complex SQL queries by about 70%.</li>
                             </ul>
                         </div>
                     </div>
@@ -293,19 +340,27 @@
                     <div class="timeline-content">
                         <div class="timeline-header">
                             <div>
-                                <h3 data-i18n="exp.freelance.title">Consultor Autônomo</h3>
-                                <span class="timeline-role" data-i18n="exp.se">Engenheiro de Software</span>
+                                <h3 data-i18n="exp.ats.title">ATS Consulting (self-employed)</h3>
+                                <span class="timeline-role" data-i18n="exp.se_consultant">Software Engineering Consultant</span>
                             </div>
-                            <span class="timeline-date" data-i18n="exp.freelance.period">Abril 2018 – Abril 2019</span>
+                            <span class="timeline-date" data-i18n="exp.ats.period">Apr 2018 – Apr 2019</span>
                         </div>
                         <div class="timeline-body">
                             <ul>
-                                <li data-i18n="exp.freelance.item1">Construção de aplicações personalizadas de alto
-                                    impacto para clientes dos setores
-                                    bancário e imobiliário utilizando C# (.NET Core), JavaScript e PHP.</li>
-                                <li data-i18n="exp.freelance.item2">Liderança técnica no planejamento de
-                                    funcionalidades, análises de UX e
-                                    reestruturação completa de sistemas antigos.</li>
+                                <li data-i18n="exp.ats.item1">Built custom applications for banking and real estate clients with C# (.NET Core), JavaScript, and PHP.</li>
+                                <li data-i18n="exp.ats.item2">Ran feature planning, UX analysis, and the restructuring of legacy systems together with each client.</li>
+                            </ul>
+                            <h4>Concrelongo</h4>
+                            <ul>
+                                <li data-i18n="exp.ats.concrelongo">Built the Concrete Management System end to end, from design to deployment, including logistics route optimization algorithms.</li>
+                            </ul>
+                            <h4>Meanas</h4>
+                            <ul>
+                                <li data-i18n="exp.ats.meanas">Built mobile apps and backend services with React Native and Node.js, and provided architecture consulting for .NET Core with AngularJS integration.</li>
+                            </ul>
+                            <h4 data-i18n="exp.achievements">Achievements</h4>
+                            <ul>
+                                <li data-i18n="exp.ats.ach1">Delivered around 40% operational efficiency gain in Concrelongo's delivery routes with the system built.</li>
                             </ul>
                         </div>
                     </div>
@@ -316,109 +371,16 @@
                     <div class="timeline-content">
                         <div class="timeline-header">
                             <div>
-                                <h3>Meanas</h3>
-                                <span class="timeline-role" data-i18n="exp.fullstack">Desenvolvedor Full Stack</span>
+                                <h3 data-i18n="exp.past.title">Past Professional Experiences</h3>
+                                <span class="timeline-role" data-i18n="exp.past.subtitle">Web &amp; Front End Development</span>
                             </div>
-                            <span class="timeline-date" data-i18n="exp.meanas.period">Setembro 2018 – Dezembro
-                                2018</span>
+                            <span class="timeline-date" data-i18n="exp.past.period">Jan 2016 – Mar 2018</span>
                         </div>
                         <div class="timeline-body">
                             <ul>
-                                <li data-i18n="exp.meanas.item1">Criação de aplicações móveis e serviços de backend
-                                    utilizando o ecossistema
-                                    JavaScript (React Native e NodeJS).</li>
-                                <li data-i18n="exp.meanas.item2">Prestação de consultoria especializada para arquitetura
-                                    de projetos em .NET Core e
-                                    integração com AngularJS.</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-header">
-                            <div>
-                                <h3>Concrelongo</h3>
-                                <span class="timeline-role" data-i18n="exp.web.fullstack">Desenvolvedor Web Full
-                                    Stack</span>
-                            </div>
-                            <span class="timeline-date" data-i18n="exp.concrelongo.period">Maio 2018 – Agosto
-                                2018</span>
-                        </div>
-                        <div class="timeline-body">
-                            <ul>
-                                <li data-i18n="exp.concrelongo.item1">Desenvolvimento integral do Sistema de Gestão de
-                                    Concreto (SGC), gerenciando o ciclo
-                                    de vida completo do software.</li>
-                                <li data-i18n="exp.concrelongo.item2">Implementação de algoritmos focados em otimização
-                                    de rotas logísticas, gerando
-                                    ganhos operacionais de eficiência de cerca de 40%.</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-header">
-                            <div>
-                                <h3>Unidesk Consultoria e Informática LTDA</h3>
-                                <span class="timeline-role" data-i18n="exp.web">Desenvolvedor Web</span>
-                            </div>
-                            <span class="timeline-date" data-i18n="exp.unidesk.period">Outubro 2017 – Março 2018</span>
-                        </div>
-                        <div class="timeline-body">
-                            <ul>
-                                <li data-i18n="exp.unidesk.item1">Desenvolvimento frontend focado em interfaces de
-                                    WebMapping altamente interativas.
-                                </li>
-                                <li data-i18n="exp.unidesk.item2">Apoio estrutural no design da arquitetura de backend
-                                    visando suportar alta
-                                    escalabilidade do produto.</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-header">
-                            <div>
-                                <h3>SearchOnMath</h3>
-                                <span class="timeline-role" data-i18n="exp.frontend">Desenvolvedor Front End</span>
-                            </div>
-                            <span class="timeline-date" data-i18n="exp.searchonmath.period">Junho 2017 – Outubro
-                                2017</span>
-                        </div>
-                        <div class="timeline-body">
-                            <ul>
-                                <li data-i18n="exp.searchonmath.item1">Construção da 3ª versão da interface web da
-                                    aplicação, focando fortemente em
-                                    responsividade e usabilidade voltada para o público científico e acadêmico.</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-header">
-                            <div>
-                                <h3>Universidade Federal de Alfenas (NTI)</h3>
-                                <span class="timeline-role" data-i18n="exp.web">Desenvolvedor Web</span>
-                            </div>
-                            <span class="timeline-date" data-i18n="exp.ufal.period">Janeiro 2016 – Abril 2016</span>
-                        </div>
-                        <div class="timeline-body">
-                            <ul>
-                                <li data-i18n="exp.ufal.item1">Sustentação técnica, manutenção preventiva e
-                                    desenvolvimento de novos módulos para
-                                    os sistemas internos de gestão acadêmica e administrativa da instituição.</li>
+                                <li data-i18n="exp.past.item1">Web Developer at Unidesk Consultoria e Informática · Oct 2017 – Mar 2018</li>
+                                <li data-i18n="exp.past.item2">Front End Developer at SearchOnMath · Jun 2017 – Oct 2017</li>
+                                <li data-i18n="exp.past.item3">Web Developer at the Federal University of Alfenas (NTI) · Jan 2016 – Apr 2016</li>
                             </ul>
                         </div>
                     </div>
@@ -431,9 +393,9 @@
             <h2 class="section-title" data-i18n="contact.title">Contact</h2>
             <p data-i18n="contact.subtitle">Get in touch using the links below:</p>
             <div class="social-links">
-                <a href="https://github.com/atsouza" target="_blank" class="social-btn"><i class="fab fa-github"></i>
+                <a href="https://github.com/atsouza" target="_blank" rel="noopener noreferrer" class="social-btn"><i class="fab fa-github"></i>
                     GitHub</a>
-                <a href="https://www.linkedin.com/in/atsouza/" target="_blank" class="social-btn"><i
+                <a href="https://www.linkedin.com/in/atsouza/" target="_blank" rel="noopener noreferrer" class="social-btn"><i
                         class="fab fa-linkedin"></i> LinkedIn</a>
             </div>
         </section>
